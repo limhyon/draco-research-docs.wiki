@@ -2,4 +2,4 @@ Welcome to the draco-research-docs wiki!
 
 # Introduction
 
-Introduction here
+[About UVify Draco Research](https://github.com/limhyon/draco-research-docs/wiki/About-UVify-Draco-Research)
